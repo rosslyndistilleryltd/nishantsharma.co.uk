@@ -1120,3 +1120,6 @@ button.li{font:inherit;font-size:11px;letter-spacing:.24em;text-transform:upperc
 @media (max-width:760px){.cf-grid{grid-template-columns:1fr}}
 .ftr .cform .cf-ok span,.ftr .cform .cf-ok a{font-size:14px;letter-spacing:0;text-transform:none;opacity:1}
 .ftr .cform label>span{display:block}
+
+.partcard .partlink{display:inline-block;margin-top:14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:inherit;opacity:.72;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;min-height:24px}
+.partcard .partlink:hover,.partcard .partlink:focus-visible{opacity:1}
